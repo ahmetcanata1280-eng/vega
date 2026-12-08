@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Vega</string>
+    <string name="app_subtitle">Sakin Not ve Bilgi Uzayı</string>
+    <string name="mode_normal">Normal</string>
+    <string name="mode_space_3d">3D Uzay</string>
+    <string name="search_placeholder">Başlık, içerik veya #etiket ara…</string>
+    <string name="quick_capture">Hızlı Not</string>
+    <string name="daily_note">Günlük Not</string>
+    <string name="ai_assistant">Vega AI</string>
+    <string name="settings">Ayarlar</string>
+    <string name="inbox_cluster">Gelen Kutusu</string>
+    <string name="backlinks_title">Geri Bağlantılar (Backlinks)</string>
+    <string name="version_history">Sürüm Geçmişi</string>
+    <string name="reset_space_layout">Uzayı Standarda Göre Yeniden Diz</string>
+    <string name="offline_ai_notice">API anahtarı girilmediği için sıfır internet isteği yapılır (%100 çevrimdışı).</string>
+</resources>
